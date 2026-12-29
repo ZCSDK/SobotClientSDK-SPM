@@ -20,8 +20,8 @@
 "暂不评价" = "Rate later";
 "轻触拍照，按住摄像" = "Tap the camera and hold to shoot";
 "请选择要咨询的内容" = "Please select the content to consult";
-"请选择要咨询的业务" = "Select the issue to consult";
-"换业务" = "Switch Business";
+"请选择要咨询的业务" = "Select an option";
+"换业务" = "Switch";
 "换一组" = "More";
 "建议为必填" = "Suggestions are required";
 "服务评价" = "Feedback";
@@ -353,3 +353,7 @@
 
 /* 在线附件类型拒绝提示：%@ 为带点的文件后缀。 */
 "不支持发送 %@ 类型文件" = "Sending %@ files is not supported";
+
+"该知识来源已删除"="This knowledge source has been deleted";
+
+"该知识来源已失效"="This knowledge source is no longer available";

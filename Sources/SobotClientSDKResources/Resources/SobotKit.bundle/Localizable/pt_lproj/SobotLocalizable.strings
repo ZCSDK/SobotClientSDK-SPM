@@ -353,3 +353,7 @@
 
 /* 在线附件类型拒绝提示：%@ 为带点的文件后缀。 */
 "不支持发送 %@ 类型文件" = "O envio de arquivos do tipo %@ não é compatível";
+
+"该知识来源已删除"="Esta fonte de conhecimento foi excluída";
+
+"该知识来源已失效"="Esta fonte de conhecimento não está mais disponível";

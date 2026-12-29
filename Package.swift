@@ -2,7 +2,7 @@
 import PackageDescription
 
 // 本轮 GitHub Release 的 Tag；每次发布时与远端版本名称保持一致。
-let releaseVersion = "4.7.4"
+let releaseVersion = "4.7.5"
 
 // 三个附件共用的下载目录；Release 和附件公开发布后才可访问。
 let releaseBaseURL = "https://github.com/ZCSDK/SobotClientSDK-SPM/releases/download/\(releaseVersion)"
@@ -23,19 +23,19 @@ let package = Package(
         .binaryTarget(
             name: "SobotCommon",
             url: "\(releaseBaseURL)/SobotCommon.xcframework.zip",
-            checksum: "2d8baa90ae12c250a04dbf6f02071ba655afceb1426e175332777b5114aff22e"
+            checksum: "c005f9a384db256250824c787f9145a846a5be7c5c2d8debbb2ad4cb9494277e"
         ),
         // ChatClient：校验值只对应本轮生成的同名 ZIP。
         .binaryTarget(
             name: "SobotChatClient",
             url: "\(releaseBaseURL)/SobotChatClient.xcframework.zip",
-            checksum: "9f8205b90e01a97f439760d019d805bd8453b482641a4a8a1eaef20b6b687dab"
+            checksum: "2c1f71e563037481a1322530ccbb72a00d9b394261512d8bc9a2d2e674f161b0"
         ),
         // Kit：保留原模块名，下载位置随 releaseVersion 更新。
         .binaryTarget(
             name: "SobotKit",
             url: "\(releaseBaseURL)/SobotKit.xcframework.zip",
-            checksum: "c8ec877d0d8b1c69413c3cf0ae3989ffdf25a983e82138b435b00fd5e43e58c6"
+            checksum: "e53dfebadadcc66384e9a667a09a0f3e82546138283368fea1f269cc2f10ed27"
         ),
         // Objective-C 资源模块同时提供 Swift 可调用的公开接口。
         .target(
